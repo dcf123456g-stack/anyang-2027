@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>안양·범계·평촌 상황별 맛집·꿀정보 | @uknow_anyang</title>
+<meta name="description" content="안양·범계·평촌·4호선 맛집·카페 50곳과 생활 꿀정보 34건. 상황별로 골라 보는 @uknow_anyang 무료 정리본.">
+<meta name="theme-color" content="#1C2A38">
+<meta property="og:title" content="안양·범계·평촌 상황별 맛집·꿀정보 | @uknow_anyang">
+<meta property="og:description" content="상황별 맛집·카페 50곳, 생활 꿀정보 34건을 한 화면에. @uknow_anyang 무료 정리본.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231C2A38'/%3E%3Cpath d='M32 11c-8.6 0-15.5 6.8-15.5 15.2C16.5 37.2 32 53 32 53s15.5-15.8 15.5-26.8C47.5 17.8 40.6 11 32 11z' fill='%23D55E3A'/%3E%3Ccircle cx='32' cy='26' r='5.6' fill='%23FFFDF9'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<!-- [GoatCounter 전환 추적 · 활성 (사이트 코드: 99kgs)]
+     app.js가 https://gc.zgo.at/count.js 를 불러와 https://99kgs.goatcounter.com/count 로
+     익명 방문·전환 이벤트를 보냅니다. 이벤트 path 앞에는 /anyang-2027/ 이 붙습니다.
+     코드를 빈 문자열로 비우면 외부 요청 0건(추적 꺼짐)으로 돌아갑니다. -->
+<script>
+  window.GOATCOUNTER_CODE = "99kgs";
+</script>
+</head>
+<body>
+<div class="app">
+
+  <!-- ================= 히어로 ================= -->
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand-row">
+        <span class="mark" aria-hidden="true">안</span>
+        <span class="brand">@uknow_anyang</span>
+        <span class="tagline">안양 로컬 가이드</span>
+      </div>
+      <p class="hero-kicker">ANYANG LOCAL GUIDE · 2027 EDITION</p>
+      <h1 class="hero-title">안양, 오늘 <em>어디 가지?</em></h1>
+      <p class="hero-area">@uknow_anyang · 안양·범계·평촌 · 인덕원·산본·군포·의왕</p>
+      <p class="hero-lead">상황별 맛집·카페 50곳과 생활 꿀정보 34건을 한 화면에 모았어요.</p>
+      <div class="hero-stats" aria-hidden="true">
+        <div class="hstat"><b>50</b><span>맛집·카페</span></div>
+        <div class="hstat"><b>34</b><span>꿀정보·체크</span></div>
+        <div class="hstat"><b>12.25</b><span>마지막 확인</span></div>
+      </div>
+      <p class="hero-follow">매주 새 가게·꿀정보 업데이트돼요 <span class="follow-cta">→ <a href="https://www.instagram.com/uknow_anyang/" target="_blank" rel="noopener">@uknow_anyang 팔로우</a></span></p>
+    </div>
+  </header>
+
+  <!-- ================= 탭 ================= -->
+  <nav class="tabs" aria-label="화면 선택">
+    <div class="wrap tabs-in" role="tablist" aria-label="메뉴">
+      <button type="button" class="tab" role="tab" id="tab-spot" aria-controls="panel-spot" aria-selected="true" data-tab="spot">🍽️ 맛집·카페</button>
+      <button type="button" class="tab" role="tab" id="tab-tip" aria-controls="panel-tip" aria-selected="false" tabindex="-1" data-tab="tip">💡 꿀정보·체크</button>
+      <button type="button" class="tab" role="tab" id="tab-kit" aria-controls="panel-kit" aria-selected="false" tabindex="-1" data-tab="kit">📋 정리본 받기</button>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- ================= 탭 1 · 맛집·카페 ================= -->
+    <section class="panel" id="panel-spot" role="tabpanel" aria-labelledby="tab-spot">
+      <div class="wrap">
+
+        <div class="search-box">
+          <svg class="search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <label class="sr-only" for="spot-search">맛집·카페 검색</label>
+          <input id="spot-search" class="search-input" type="search" inputmode="search" enterkeyhint="search" placeholder="가게 이름·메뉴·동네로 검색" autocomplete="off" autocapitalize="off" spellcheck="false">
+          <button type="button" id="spot-clear" class="search-clear" aria-label="검색어 지우기" hidden>✕</button>
+        </div>
+
+        <div class="filters">
+          <p class="flabel" id="lb-region">지역</p>
+          <div class="chips" role="group" aria-labelledby="lb-region" id="region-chips">
+            <button type="button" class="chip is-on" data-region="all" aria-pressed="true">전체</button>
+            <button type="button" class="chip" data-region="a" aria-pressed="false">안양·범계·평촌</button>
+            <button type="button" class="chip" data-region="b" aria-pressed="false">인덕원·산본·군포·의왕</button>
+          </div>
+
+          <p class="flabel" id="lb-sit">상황</p>
+          <div class="chips" role="group" aria-labelledby="lb-sit" id="sit-chips"></div>
+        </div>
+
+        <div class="result-bar">
+          <p class="result-count" id="spot-count" aria-live="polite">50곳</p>
+          <button type="button" class="text-btn" id="spot-reset" hidden>필터 초기화</button>
+        </div>
+
+        <div id="spot-list" class="spot-list"></div>
+
+        <p class="src">2026-12-25 확인 기준 · 공개 지도·공식 안내를 정리한 참고용이에요. 영업시간·휴무·가격은 바뀔 수 있으니 방문 전에 매장·공식 안내로 확인하세요. '확인 불가'는 확인되지 않은 항목이 있다는 뜻이에요.</p>
+
+      </div>
+    </section>
+
+    <!-- ================= 탭 2 · 꿀정보·체크 ================= -->
+    <section class="panel" id="panel-tip" role="tabpanel" aria-labelledby="tab-tip" hidden>
+      <div class="wrap">
+
+        <div class="progress-card">
+          <p class="progress-kicker">내 저장함 · 꿀정보 34건</p>
+          <p class="progress-count"><b id="saved-count">0</b> / <span id="saved-total">34</span> 저장</p>
+          <div class="bar" role="progressbar" aria-label="저장한 꿀정보 비율" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="pg-bar"><i id="pg-fill"></i></div>
+          <div class="progress-sub">
+            <span id="pg-pct">0%</span>
+            <span>누른 대로 이 기기 브라우저에만 저장돼요</span>
+          </div>
+          <div class="progress-actions">
+            <button type="button" class="ghost-btn" id="only-saved" aria-pressed="false">★ 저장한 것만 보기</button>
+            <button type="button" class="reset-btn" id="reset-saved">저장 전체 지우기</button>
+          </div>
+          <div class="reset-confirm" id="reset-confirm" role="group" aria-label="저장 초기화 확인">
+            <span>저장한 꿀정보를 모두 지울까요?</span>
+            <button type="button" class="reset-yes" id="reset-yes">지우기</button>
+            <button type="button" class="reset-no" id="reset-no">취소</button>
+          </div>
+        </div>
+
+        <details class="acc dates" id="dates-acc">
+          <summary>📅 꼭 기억할 날짜 <span class="acc-count">6개</span></summary>
+          <ul class="dates-list" id="dates-list"></ul>
+          <p class="micro">2026-12-25 확인 기준이에요. 기간이 지난 일정은 끝난 것이에요.</p>
+        </details>
+
+        <p class="flabel flabel-gap" id="lb-tipgroup">분류</p>
+        <div class="chips" role="group" aria-labelledby="lb-tipgroup" id="tip-chips"></div>
+
+        <div class="result-bar">
+          <p class="result-count" id="tip-count" aria-live="polite">34건</p>
+        </div>
+
+        <div id="tip-list" class="tip-list"></div>
+
+        <p class="src">출처: 안양시·안양도시공사·안양시립도서관·안양문화예술재단·경기도·행정안전부·응급의료포털 E-Gen·롯데백화점 공식 안내 및 공개 지도 정보. 2026-12-25 확인 기준.</p>
+
+      </div>
+    </section>
+
+    <!-- ================= 탭 3 · 정리본 받기 ================= -->
+    <section class="panel" id="panel-kit" role="tabpanel" aria-labelledby="tab-kit" hidden>
+      <div class="wrap">
+
+        <div class="card kit-hero">
+          <p class="kicker">노션 템플릿 · 무료</p>
+          <h2>정리본, 내 노션으로 통째로 복제</h2>
+          <p class="muted">이 화면의 내용이 노션 데이터베이스 2개로 들어 있어요. 복제해서 체크·메모하며 나만의 안양 리스트로 쓸 수 있어요.</p>
+          <ul class="kit-points">
+            <li><b>①</b> 상황별 맛집·카페 리스트 <span>50행</span></li>
+            <li><b>②</b> 안양·4호선 생활 꿀정보 &amp; 체크 <span>34행</span></li>
+          </ul>
+          <a class="btn btn-navy" id="notion-btn" href="https://scented-wheel-8e9.notion.site/4-uknow_anyang-441512aa347181cb8267d5b7ed4077e1" target="_blank" rel="noopener">노션 정리본 열고 복제하기 ↗</a>
+          <p class="micro">공개 노션 페이지가 새 창으로 열려요. 페이지 오른쪽 위 <b>복제</b> 버튼을 누르면 내 노션에 복사돼요.</p>
+        </div>
+
+        <div class="card kit-pdf">
+          <p class="kicker">PDF 정리본 · A4 14쪽</p>
+          <h2>인쇄해서 들고 다니고 싶다면</h2>
+          <p class="muted">같은 내용을 A4 14쪽 PDF로도 정리했어요. 인스타그램 <b>@uknow_anyang</b> 게시물에 댓글로 <b>'지도'</b>를 남기거나 DM으로 <b>'지도'</b>를 보내면 정리본(PDF·노션 링크)을 보내드려요.</p>
+          <a class="btn btn-ghost" id="ig-kit-btn" href="https://www.instagram.com/uknow_anyang/" target="_blank" rel="noopener">@uknow_anyang 인스타그램 가기 ↗</a>
+        </div>
+
+        <section class="follow-card">
+          <p class="kicker">인스타그램 @uknow_anyang</p>
+          <h2>매주 새 가게·꿀정보 업데이트돼요</h2>
+          <p>안양·범계·평촌·4호선의 상황별 맛집·카페와 생활 정보를 정리해서 올려요. 상황별 정리본이 필요하면 댓글에 <b>'지도'</b>만 남겨 주세요.</p>
+          <a class="btn btn-cream" href="https://www.instagram.com/uknow_anyang/" target="_blank" rel="noopener">@uknow_anyang 팔로우하기</a>
+        </section>
+
+        <section class="disclaimer">
+          <h3>꼭 확인해 주세요</h3>
+          <p>· 2026년 12월 25일 확인 기준으로, 공개 시트(2026-12-11 ~ 12-25 확인분)와 공식 안내만 정리한 <b>참고용</b> 자료예요. 방문 후기가 아니며 광고·협찬은 없어요.</p>
+          <p>· 영업시간·휴무·가격·팝업 기간·공공시설 일정은 바뀔 수 있어요. 방문 전에 매장·공식 안내로 한 번 더 확인하세요.</p>
+          <p>· 화면에 '확인 불가'·'일부 확인 불가'로 적힌 항목은 확인되지 않은 내용이에요. 지어내지 않고 그대로 표시했어요.</p>
+          <p>· 출처: 네이버 플레이스·카카오맵·Google Maps 공개 정보, 각 매장 안내, 안양시·안양도시공사·안양시립도서관·안양문화예술재단·경기도·행정안전부·응급의료포털 E-Gen·롯데백화점 공식 안내.</p>
+        </section>
+
+        <p class="copy">© @uknow_anyang · 안양·범계·평촌·4호선 로컬 가이드</p>
+
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<noscript>
+  <div class="wrap"><p class="notice">이 화면은 자바스크립트가 필요해요. 브라우저에서 자바스크립트를 켜고 다시 열어 주세요.</p></div>
+</noscript>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
